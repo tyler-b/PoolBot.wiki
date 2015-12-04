@@ -21,7 +21,7 @@
 <sup>6</sup>low-maintenance: system able to withstand minor splashes with no loss of function; system is not waterproof nor submersible; no capability to fill the pool and no need to refill the PoolBot with chemicals.
  
 ## Project Schematic
-![Schematic](PoolBot/docs/PoolBot System Drawing.svg)
+![Schematic](https://github.com/tyler-b/PoolBot/blob/master/docs/PoolBot%20System%20Drawing.png)
 
 ## Comparable Projects
 * Open Spa Monitor (openspamonitor.blogspot.com)
